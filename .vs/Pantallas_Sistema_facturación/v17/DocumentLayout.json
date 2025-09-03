@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sebas\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F06751-BD51-41BD-AF37-D11311789083}|Pantallas_Sistema_facturaci\u00F3n.csproj|c:\\users\\sebas\\source\\repos\\pantallas_sistema_facturaci\u00F3n\\frmestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F06751-BD51-41BD-AF37-D11311789083}|Pantallas_Sistema_facturaci\u00F3n.csproj|solutionrelative:frmestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F06751-BD51-41BD-AF37-D11311789083}|Pantallas_Sistema_facturaci\u00F3n.csproj|c:\\users\\sebas\\onedrive\\desktop\\ejercicioherramientrasentregable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F06751-BD51-41BD-AF37-D11311789083}|Pantallas_Sistema_facturaci\u00F3n.csproj|C:\\Users\\Sebas\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n\\frmasignaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B9F06751-BD51-41BD-AF37-D11311789083}|Pantallas_Sistema_facturaci\u00F3n.csproj|solutionrelative:frmasignaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F06751-BD51-41BD-AF37-D11311789083}|Pantallas_Sistema_facturaci\u00F3n.csproj|C:\\Users\\Sebas\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F06751-BD51-41BD-AF37-D11311789083}|Pantallas_Sistema_facturaci\u00F3n.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F06751-BD51-41BD-AF37-D11311789083}|Pantallas_Sistema_facturaci\u00F3n.csproj|c:\\users\\sebas\\onedrive\\desktop\\ejercicioherramientrasentregable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F06751-BD51-41BD-AF37-D11311789083}|Pantallas_Sistema_facturaci\u00F3n.csproj|C:\\Users\\Sebas\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EjercicioHerramientrasEntregable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Sebas\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.Designer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.Designer.cs",
+              "ToolTip": "C:\\Users\\Sebas\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.Designer.cs",
+              "RelativeToolTip": "..\\..\\..\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.Designer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:32:22.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmEstudiantes.cs",
+              "DocumentMoniker": "C:\\Users\\Sebas\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n\\frmEstudiantes.cs",
+              "RelativeDocumentMoniker": "frmEstudiantes.cs",
+              "ToolTip": "C:\\Users\\Sebas\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n\\frmEstudiantes.cs",
+              "RelativeToolTip": "frmEstudiantes.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAwwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T22:16:31.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EjercicioHerramientrasEntregable.cs",
+              "DocumentMoniker": "C:\\Users\\Sebas\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.cs",
+              "ToolTip": "C:\\Users\\Sebas\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.cs",
+              "RelativeToolTip": "..\\..\\..\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T14:37:29.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EjercicioHerramientrasEntregable.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Sebas\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.cs",
+              "ToolTip": "C:\\Users\\Sebas\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\OneDrive\\Desktop\\EjercicioHerramientrasEntregable.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T18:31:23.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAsignaturas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Sebas\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n\\frmAsignaturas.cs",
+              "RelativeDocumentMoniker": "frmAsignaturas.cs",
+              "ToolTip": "C:\\Users\\Sebas\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n\\frmAsignaturas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frmAsignaturas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:24:19.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Sebas\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n\\frmLogin.cs",
+              "RelativeDocumentMoniker": "frmLogin.cs",
+              "ToolTip": "C:\\Users\\Sebas\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n\\frmLogin.cs",
+              "RelativeToolTip": "frmLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T14:37:06.5Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
